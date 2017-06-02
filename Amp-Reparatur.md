@@ -1,3 +1,5 @@
 # Peavey Bass Mark III
 
 [[[http://www.kobra.hr/Schematics/Peavey/Peavey%20400BH%20Power%20Amplifier.jpg]]](http://www.kobra.hr/Schematics/Peavey/Peavey%20400BH%20Power%20Amplifier.jpg)
+
+- Power BJT [SJ6357](http://www.nteinc.com/specs/200to299/pdf/nte284.pdf)
