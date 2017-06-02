@@ -1,6 +1,6 @@
 # Maschinen
 ## Dringend
-- Tischschleifmaschine
+- Tellerschleifmaschine *(Flo)*
 
 ## Wär gut
 
