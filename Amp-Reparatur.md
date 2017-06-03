@@ -7,4 +7,4 @@
 - [Peavey semiconductor cross-reference](http://matthieu.benoit.free.fr/cross/competitive/Peavey_Transistor_Cross.pdf)
 
 ## Status
-- Erst war eine diode auf dem Power Amp board kurz, nach Reparatur nun ein Ausgangstransistor.  Alter Defekt oder ueberspannung?
+- Erst war eine diode auf dem Power Amp board kurz, nach Reparatur nun ein Ausgangstransistor.  Alter Defekt oder Ueberspannung?
