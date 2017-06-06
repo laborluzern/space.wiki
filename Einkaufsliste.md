@@ -9,6 +9,7 @@
 ## Dringend
 - MicroUSB-Kabel
 - Multimeter Probes
+- Widerstandsset
 
 ## Wär gut
 
