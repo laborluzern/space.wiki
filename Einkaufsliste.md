@@ -18,6 +18,6 @@
 ***
 # Maschinen
 ## Dringend
-- Tellerschleifmaschine *(Flo)*
+- Tellerschleifmaschine *(Flo)* [?](https://www.ricardo.ch/kaufen/handwerk-und-garten/elektrowerkzeuge/schleifen-und-polieren/bandschleifer-und-tellerschleifer-375-watt/v/an909103424/)
 
 ## Wär gut
