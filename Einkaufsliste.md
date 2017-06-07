@@ -10,6 +10,7 @@
 - MicroUSB-Kabel
 - Multimeter Probes
 - Loetzinn Pb
+- Flussmittelpaste
 
 ## Wär gut
 
