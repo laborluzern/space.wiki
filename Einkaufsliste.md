@@ -3,6 +3,7 @@
 - Feuerzeuge
 
 ## Wär gut
+- Schmierfett
 
 ***
 # Elektro
@@ -10,7 +11,7 @@
 - MicroUSB-Kabel
 - Multimeter Probes
 - Loetzinn Pb
-- Flussmittelpaste
+- Flussmittelpaste (Spritzenformat)
 
 ## Wär gut
 
