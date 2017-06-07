@@ -9,7 +9,7 @@
 ## Dringend
 - MicroUSB-Kabel
 - Multimeter Probes
-- Widerstandsset
+- Loetzinn Pb
 
 ## Wär gut
 
