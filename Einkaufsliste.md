@@ -12,6 +12,7 @@
 - Multimeter Probes
 - Loetzinn Pb
 - Flussmittelpaste (Spritzenformat)
+- 9V batteries
 
 ## Wär gut
 
