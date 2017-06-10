@@ -3,7 +3,9 @@
 - Feuerzeuge
 
 ## Wär gut
-- Schmierfett
+
+## Gekauft
+- Schmierfett (simon)
 
 ***
 # Elektro
@@ -12,9 +14,11 @@
 - Multimeter Probes
 - Loetzinn Pb
 - Flussmittelpaste (Spritzenformat)
-- 9V batteries
 
 ## Wär gut
+
+## Gekauft
+- 9V batteries (simon)
 
 ***
 # Maschinen
