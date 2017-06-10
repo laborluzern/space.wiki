@@ -11,13 +11,13 @@
 # Elektro
 ## Dringend
 - MicroUSB-Kabel
-- Multimeter Probes
 - Loetzinn Pb
 - Flussmittelpaste (Spritzenformat)
 
 ## Wär gut
 
 ## Gekauft
+- Multimeter Probes (simon)
 - 9V batteries (simon)
 
 ***
