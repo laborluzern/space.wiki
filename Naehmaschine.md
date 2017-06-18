@@ -1,0 +1,1 @@
+braucht Drehstrom zum Betrieb.  VFD aus China?
