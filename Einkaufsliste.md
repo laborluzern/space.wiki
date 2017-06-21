@@ -17,7 +17,7 @@
 ## Wär gut
 
 ## Privat
-- PJ-068B-SMT (Oli)
+- PJ-068B-SMT (Oli), http://www.aformatique.fr/manual/asus_k53_series_notebook.pdf
 
 ## Gekauft
 - Multimeter Probes (simon)
