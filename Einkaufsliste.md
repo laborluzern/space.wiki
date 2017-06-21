@@ -16,6 +16,9 @@
 
 ## Wär gut
 
+## Privat
+- PJ-068B-SMT (Oli)
+
 ## Gekauft
 - Multimeter Probes (simon)
 - 9V batteries (simon)
