@@ -1,1 +1,1 @@
-braucht Drehstrom zum Betrieb.  VFD aus China?
+braucht Drehstrom zum Betrieb, 550W.  VFD aus China?
