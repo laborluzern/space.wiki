@@ -11,7 +11,6 @@
 # Elektro
 ## Dringend
 - MicroUSB-Kabel
-- Loetzinn Pb
 - Flussmittelpaste (Spritzenformat)
 
 ## Wär gut
@@ -22,6 +21,7 @@
 ## Gekauft
 - Multimeter Probes (simon)
 - 9V batteries (simon)
+- Loetzinn Pb (simon)
 
 ***
 # Maschinen
