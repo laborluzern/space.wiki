@@ -1,1 +1,2 @@
-Panasonic NUA E-Bike Motor
+- Panasonic NUA E-Bike Motor
+- innen vermutlich: https://www.pedelecforum.de/forum/index.php?threads/panasonic-mittelmotor-26-v-250-w-nach-42-000km.27324/
