@@ -12,7 +12,7 @@
 
 # Warwick Profet 4
 
-[[http://warwick.de/sys/tools/download.php?selected_file=warwick/data/Warwick.de/Technical%20PDF/Scematic/Discontinued%20WW/Amps/Amphead/ProFetIV_S2_from%20Serialnumber%20H14934.pdf]](http://warwick.de/sys/tools/download.php?selected_file=warwick/data/Warwick.de/Technical%20PDF/Scematic/Discontinued%20WW/Amps/Amphead/ProFetIV_S2_from%20Serialnumber%20H14934.pdf)
+[Schematics](http://warwick.de/sys/tools/download.php?selected_file=warwick/data/Warwick.de/Technical%20PDF/Scematic/Discontinued%20WW/Amps/Amphead/ProFetIV_S2_from%20Serialnumber%20H14934.pdf)
 
 ## Status
 - Poti war gebrochen. Temporär ersetzt mit ein 220K log Poti.
