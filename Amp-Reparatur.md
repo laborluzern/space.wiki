@@ -8,3 +8,12 @@
 
 ## Status
 - Erst war eine diode auf dem Power Amp board kurz, nach Reparatur nun ein Ausgangstransistor.  Alter Defekt oder Ueberspannung?
+
+
+# Warwick Profet 4
+
+[[http://warwick.de/sys/tools/download.php?selected_file=warwick/data/Warwick.de/Technical%20PDF/Scematic/Discontinued%20WW/Amps/Amphead/ProFetIV_S2_from%20Serialnumber%20H14934.pdf]](http://warwick.de/sys/tools/download.php?selected_file=warwick/data/Warwick.de/Technical%20PDF/Scematic/Discontinued%20WW/Amps/Amphead/ProFetIV_S2_from%20Serialnumber%20H14934.pdf)
+
+## Status
+- Poti war gebrochen. Temporär ersetzt mit ein 220K log Poti.
+- Möglich Ersatz: https://www.musikding.de/Potentiometer-16mm-100k-log-pcb-6mm
