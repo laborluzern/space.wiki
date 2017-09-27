@@ -3,6 +3,23 @@
 Power supply US250 
 http://www.andysarcade.de/data/coinop/videogames/power_supplies/us250_us350_manual.pdf
 
+CRT Hantarex MTC 9000
+http://www.freeinfosociety.com/electronics/schemview.php?id=2245
+
+Jamma Pinbelegung
+http://www.wolfgangrobel.de/arcadetech/img_jamma/jamma.jpg
+
+Projekt Fabio:
+
+Rasperry PI mit Retro Image im Arcade zu Installieren.
+
+Herausforderung:
+Digitales HDMI Signal auf VGA/ Auflösung?
+-> Konverter wird benötigt.
+->Red/Green/Blue/H-Sync/V-Sync von CRT Circuit durch Schalter von Originalzustand (Jamma IN/Arcade Module) in Input Rasperry PI Modus zu switchen
+
+Buttons und Joystick mit Rasperry zu programmieren/schalten
+
 ## Links
 
 Andy's Arcade (verschiede Kabinetten und Monitors): http://www.andysarcade.de/gen_unicab.html
