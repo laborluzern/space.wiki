@@ -26,5 +26,5 @@ Aufgaben:
 ## Bausätze Ideen
 - Piezo Drum Machine
 - Piezo Drums 
-- LTC1799 Pitch [LINK](https://www.circuitbenders.co.uk/forsale/LTC/LTCguide1.html)
+- LTC1799 osc [LINK](https://www.circuitbenders.co.uk/forsale/LTC/LTCguide1.html)
 - 555 TIMER LFO [LINK](http://scott.joviansynth.com/fatman/vcolfo1.html)
