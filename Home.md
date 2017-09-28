@@ -1,1 +1,1 @@
-Welcome to the space wiki!
+Welcome to the LaborLuzern-space wiki!
