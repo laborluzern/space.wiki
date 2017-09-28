@@ -1,16 +1,32 @@
 # Allgemein
 ## Dringend
 - Feuerzeuge
+- Kabelbinder Set
+- Senkkopfbohrer diverse
+- Panzertape Diverse
+- Malerklebeband (Fabio organisiert mit fünf Finger Rabatt von Baustelle)
+- Holzschrauben	Diverse
+- Schraubenschlüssel Set
+- Rätsche & Nüsse Set
+- Bit Set Set
+- Holzbohrer Set	
+- Eisensäge Blatt (bestenfalls anhand Muster)	
+- Edding Schwarz	
+- Seitenschneider	
+- Heissleimpatronen	
+- Feinschraubenzieher Set	
+- 9v Batterien BLOCK	
+- Schraubenzieheset mit Bitaufsatzmöglichkeit
+- decoupiersäge (bestenfalls anhand Muster)	
 
 ## Wär gut
 - Schmierfett
-
-***
-
+- Lochbohrer Sett METAL
+- Gewindebohrer Set
 
 ***
 # Elektro
-## Dringend
+## Dringend ( Simon übernimmt Bestellung, Danke!)
 - MicroUSB-Kabel
 - Flussmittelpaste (Spritzenformat)
 - Dreh-Potentiometer ( 500ohm, 1k, 10k, 100k, 200k, 500k, 1m)
@@ -42,7 +58,12 @@
 ***
 # Maschinen
 ## Dringend
+- Dremel Aufsätze Fräseblatt Metall und Kunstoff + Dremel Fassungen
+- Lötkolben aus gutem Elternhaus
+
 
 
 ## Wär gut
 - Tellerschleifmaschine *(Flo)* [?](https://www.ricardo.ch/kaufen/handwerk-und-garten/elektrowerkzeuge/schleifen-und-polieren/bandschleifer-und-tellerschleifer-375-watt/v/an909103424/)
+- Multicutter
+
