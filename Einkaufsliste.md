@@ -29,7 +29,7 @@
 ## Dringend ( Simon übernimmt Bestellung, Danke!)
 - MicroUSB-Kabel
 - Flussmittelpaste (Spritzenformat)
-- Dreh-Potentiometer ( 500ohm, 1k, 10k, 100k, 200k, 500k, 1m)
+- Dreh-Potentiometer ( 500ohm )
 - Kipp Schalter ( Rastend/Tastend (weniger tastend) Ein/aus EIN/AUS/EIN
 - Jack 6.5 & 3.5 M&F ( mehr 6.5mm)
 - Lötzinn
