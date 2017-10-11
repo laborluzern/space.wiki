@@ -18,7 +18,7 @@
 - 9v Batterien BLOCK	
 - Schraubenzieheset mit Bitaufsatzmöglichkeit
 - decoupiersäge (bestenfalls anhand Muster)	
-
+**- Scheiblehre mitutoyo? **
 ## Wär gut
 - Schmierfett
 - Lochbohrer Sett METAL
