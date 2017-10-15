@@ -29,14 +29,9 @@
 ## Dringend ( Simon übernimmt Bestellung, Danke!)
 - MicroUSB-Kabel
 - Flussmittelpaste (Spritzenformat)
-- Dreh-Potentiometer ( 500ohm )
-- Kipp Schalter ( Rastend/Tastend (weniger tastend) Ein/aus EIN/AUS/EIN
-- Jack 6.5 & 3.5 M&F ( mehr 6.5mm)
+- Kipp Schalter (Tastend Ein/aus/ein)
 - Lötzinn
-- Ampere Sicherungen diverse
 - Shrink Tubes Batterien
-- BNC zu Chinch mind. 20stk
-- Krokodilklemmen (wir haben kaum noch..)
 - Wirekabel (Breadboard)
 - FI Schutzstecker
 - NE555 TIMER
@@ -50,11 +45,7 @@
 
 ## Privat
 
-## Gekauft
-- Multimeter Probes (simon)
-- 9V batteries (simon)
-- Loetzinn Pb (simon)
-> 
+
 ***
 # Maschinen
 ## Dringend
