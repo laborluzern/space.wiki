@@ -1,5 +1,6 @@
 # Allgemein
 ## Dringend
+- 2komponenten killer Kleber aus china
 - Feuerzeuge
 - Kabelbinder Set
 - Senkkopfbohrer diverse
