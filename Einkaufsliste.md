@@ -19,7 +19,7 @@
 - Feinschraubenzieher Set	
 - Schraubenzieheset mit Bitaufsatzmöglichkeit (glaub das ist nicht gut)
 - decoupiersäge (bestenfalls anhand Muster)	
-**- Schieblehre mitutoyo? ** - die billigen vom baumarkt gehn auch
+- **Schieblehre mitutoyo? ** - die billigen vom baumarkt gehn auch
 ## Wär gut
 - Schmierfett
 - Lochbohrer Sett METAL
