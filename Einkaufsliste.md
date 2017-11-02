@@ -1,6 +1,7 @@
 # Allgemein
 ## Dringend
-- 2komponenten killer Kleber aus china
+- isopropanol
+- aceton
 - Feuerzeuge
 - Kabelbinder Set
 - Senkkopfbohrer diverse
@@ -16,10 +17,9 @@
 - Seitenschneider	
 - Heissleimpatronen	
 - Feinschraubenzieher Set	
-- 9v Batterien BLOCK	
-- Schraubenzieheset mit Bitaufsatzmöglichkeit
+- Schraubenzieheset mit Bitaufsatzmöglichkeit (glaub das ist nicht gut)
 - decoupiersäge (bestenfalls anhand Muster)	
-**- Scheiblehre mitutoyo? **
+**- Schieblehre mitutoyo? ** - die billigen vom baumarkt gehn auch
 ## Wär gut
 - Schmierfett
 - Lochbohrer Sett METAL
@@ -52,10 +52,10 @@
 ## Dringend
 - Dremel Aufsätze Fräseblatt Metall und Kunstoff + Dremel Fassungen
 - Lötkolben aus gutem Elternhaus
-
+- Crimpzange (Engineer PAD-11?)
 
 
 ## Wär gut
 - Tellerschleifmaschine *(Flo)* [?](https://www.ricardo.ch/kaufen/handwerk-und-garten/elektrowerkzeuge/schleifen-und-polieren/bandschleifer-und-tellerschleifer-375-watt/v/an909103424/)
 - Multicutter
-
+- Drebank, Fraese
