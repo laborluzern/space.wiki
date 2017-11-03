@@ -1,0 +1,13 @@
+- BackUp to the Roots
+- Blender Schänder
+- Wiki und die starken Hacker
+- Micro Python, die tödliche Giftschlange
+- Amp Vamps
+- UnBrick my heart (äh phone)
+- PureData hater
+- MicroBit-Shit
+- Fuck the Protokoll FTP
+- VGArsch
+- PGP das tut weh
+- E-Giti-Shitty
+- Wie löten ohne Kröten
