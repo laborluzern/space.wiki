@@ -11,3 +11,4 @@
 - PGP das tut weh
 - E-Giti-Shitty
 - Wie löten ohne Kröten
+- Beitrag von Paul zu seinem Buch: "Kybernetik, Kapitalismus, Revolutionen. Emanzipatorische Positionen im technologischen Wandel"
