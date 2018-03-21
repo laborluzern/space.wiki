@@ -57,6 +57,4 @@
 
 
 ## Wär gut
-- Tellerschleifmaschine *(Flo)* [?](https://www.ricardo.ch/kaufen/handwerk-und-garten/elektrowerkzeuge/schleifen-und-polieren/bandschleifer-und-tellerschleifer-375-watt/v/an909103424/)
-- Multicutter
 - Drebank, Fraese
