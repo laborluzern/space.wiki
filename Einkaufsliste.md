@@ -21,6 +21,7 @@
 - decoupiersäge (bestenfalls anhand Muster)	
 - **Schieblehre mitutoyo?** - die billigen vom baumarkt gehn auch
 - Stecklschlüssel Set
+Spezialschraubenzeiher CONRAD set 70.- laut Daniel
 ## Wär gut
 - Schmierfett
 - Lochbohrer Sett METAL
