@@ -20,6 +20,7 @@
 - Schraubenzieheset mit Bitaufsatzmöglichkeit (glaub das ist nicht gut)
 - decoupiersäge (bestenfalls anhand Muster)	
 - **Schieblehre mitutoyo?** - die billigen vom baumarkt gehn auch
+- Stecklschlüssel Set
 ## Wär gut
 - Schmierfett
 - Lochbohrer Sett METAL
