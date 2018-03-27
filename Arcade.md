@@ -15,11 +15,19 @@ Rasperry PI mit Retro Image im Arcade zu Installieren.
 
 Herausforderung:
 Digitales HDMI Signal auf VGA/ Auflösung?
--> Konverter wird benötigt.
+-> Konverter wird benötigt. **Update 27.03.18 Konverter Vorhanden**
 ->Red/Green/Blue/H-Sync/V-Sync von CRT Circuit durch Schalter von Originalzustand (Jamma IN/Arcade Module) in Input Rasperry PI Modus zu switchen
-
 Buttons und Joystick mit Rasperry zu programmieren/schalten
 
+**Update 27.03.18**
+
+Habe bereits einen VGA Pin mit der CRT Treiber-PCB verbunden. Monitor reagiert nicht auf Test mit VGA-OUT von Notebook.
+
+Mögliche Probleme:
+- Zu lange Litzen, keine Isolation = Videosignal wird nicht erkannt?
+- Ground problem von H- und V-Sync
+- Da ich den Selfmade-VGA Connector an die bereits installierten Lüsterklemmen, welche im Originalzustand den Output von JAMMA-Connector zum CRT führen, angehängt habe, könnte es sein dass diese Verkabelung nicht für einen VGA-Input gemacht sind. Ich habe diese Vermutung weill auf der [JAMMA-Pinbelegung](http://www.wolfgangrobel.de/arcadetech/img_jamma/jamma.jpg)
+kein H-Sync oder H-Ground vertreten ist. Möglicherweise könnte abhilfe durch direktes verlöten des  Selfmade-VGA connector auf CRT Treiber Platine geschaffen werden
 ## Links
 
 Andy's Arcade (verschiede Kabinetten und Monitors): http://www.andysarcade.de/gen_unicab.html
