@@ -1,15 +1,11 @@
 # Allgemein
 ## Dringend
 - isopropanol
-- aceton
 - Feuerzeuge
-- Kabelbinder Set
 - Senkkopfbohrer diverse
 - Panzertape Diverse
-- Malerklebeband (Fabio organisiert mit fünf Finger Rabatt von Baustelle)
 - Holzschrauben	Diverse
 - Schraubenschlüssel Set
-- Rätsche & Nüsse Set
 - Bit Set Set
 - Holzbohrer Set	
 - Eisensäge Blatt (bestenfalls anhand Muster)	
@@ -19,8 +15,7 @@
 - Feinschraubenzieher Set	
 - Schraubenzieheset mit Bitaufsatzmöglichkeit (glaub das ist nicht gut)
 - decoupiersäge (bestenfalls anhand Muster)	
-- **Schieblehre mitutoyo?** - die billigen vom baumarkt gehn auch
-- Stecklschlüssel Set
+- **Schieblehre mitutoyo?** - die billigen vom baumarkt gehn auch - gleicher preis
 Spezialschraubenzeiher CONRAD set 70.- laut Daniel
 ## Wär gut
 - Schmierfett
@@ -52,7 +47,6 @@ Spezialschraubenzeiher CONRAD set 70.- laut Daniel
 ***
 # Maschinen
 ## Dringend
-- Dremel Aufsätze Fräseblatt Metall und Kunstoff + Dremel Fassungen
 - Lötkolben aus gutem Elternhaus
 - Crimpzange (Engineer PAD-11?)
 
