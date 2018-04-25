@@ -4,5 +4,5 @@
 # Lager
 * Spindel
   * Lager: NSK "Magneto" E13
-  * Tellerfedern (disc spring): vermutlich DIN2093 28x14.2, Staerke unklar
+  * Tellerfedern (disc spring): vermutlich DIN2093C 28x14.2x0.8
 * Pulley- & Rollkoerner-Lager: vermutlich 626
