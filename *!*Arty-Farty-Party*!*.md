@@ -12,8 +12,35 @@ Spektrumanalysatoren werden unter anderem im Bereich der elektrischen Schaltungs
 ## Funktionstüchtigkeit: 
 Unbekannt.
 
+## Literatur:
+Y. Cheng, J. T. Kringlebotn, W. H. Loh, R. I. Laming, and D. N. Payne, "Stable single-frequency traveling-wave fiber loop laser with integral saturable-absorber-based tracking narrow-band filter," Opt. Lett. 20, 875-877 (1995)
+
+Wen-Long Chin, "Spectrum Sensor Employing Continuous Pilot Tones in Cognitive Radio Systems", Access IEEE, vol. 5, pp. 8444-8450, 2017.
+
+Kyounghwan Lee, Aylin Yener, "Throughput Enhancing Cooperative Spectrum Sensing Strategies for Cognitive Radios", Signals Systems and Computers 2007. ACSSC 2007. Conference Record of the Forty-First Asilomar Conference on, pp. 2045-2049, 2007.
+
 ## Interessenten:
 
+## Hersteller:
+Ricoh
+
+## Name:
+Auto 8P Trioscope
+
+## Beschreibung: 
+
+Linse : Rikenon P 1 : 1,4 f = 15-25mm 
+Band : Super 8mm , Double 8mm film 
+Lampe: 8V 50 W 
+Kapazität Band: 120m 
+Ton : Nein
+
+Das Trioscope vom Labor Luzern ist ein wertvolles und filmgeschichtlich relevantes Artefakt. Es entstammt der geheimen Sammlung Alfred Hitchcocks. Wie in seiner Biografie nachzulesen, fand darauf die erste private Filmvorführung von "Bugs Bunny" (Heimdahl 1966, USA) in Hitchcocks geheimer Filmkammer statt. Aufgrund einer falschen Einstellung ging die Filmrolle der Nachwelt verloren. Glücklicherweise wurde 1986 eine zweite Kopie davon entdeckt, die nun im Smithsonian National Museum for American History in der Sammlung "Popular Culture" lagert. 
+
+## Funktionstüchtigkeit:
+Unbekannt.
+
+## Interessenten:
 
 
 Liste der Standorte:
