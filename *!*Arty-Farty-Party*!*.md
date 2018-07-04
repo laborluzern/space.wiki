@@ -51,4 +51,23 @@ Beck, Jerry; Friedwald, Will (1989). Looney Tunes and Merrie Melodies. New York:
 ## Interessenten:
 
 
+# Objekt 3
+
+## Hersteller:
+Sony
+
+## Name:
+Mavigraph Color Video Printer  UP-1200RP
+
+## Beschreibung
+In den 90er wurden Herzchirurgen zu den Popstars der Medizin. Video Printer waren damals unabdingbar, um den Ansturm an Fans und ihren Bedarf an Autogrammkarten zu decken. Der Mavigraph B/W Printer revolutionierte die effiziente Abfertigung von Fans und entlastete auch die übrige medizinische Infrastruktur enorm. Der Mavigraph Farbdrucker wurde entwickelt aufgrund der starken Nachfrage nach besseren Bildern der Herzchirurgen,   
+
+## Literatur:
+Stephenson L.W. (2008) History of Cardiac Surgery. In: Norton J.A. et al. (eds) Surgery. Springer, New York, NY.
+
+## Funktionsfähigkeit:
+Unbekannt.
+
+## Interessenten:
+
 Liste der Standorte:
