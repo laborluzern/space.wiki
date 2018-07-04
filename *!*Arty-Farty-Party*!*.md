@@ -1,5 +1,6 @@
 # Liste der Objekte:
 
+# Objekt 1
 ## Hersteller: 
 Brüel & Kjaer
 ## Name: 
@@ -14,13 +15,15 @@ Unbekannt.
 
 ## Literatur:
 Y. Cheng, J. T. Kringlebotn, W. H. Loh, R. I. Laming, and D. N. Payne, "Stable single-frequency traveling-wave fiber loop laser with integral saturable-absorber-based tracking narrow-band filter," Opt. Lett. 20, 875-877 (1995)
-
+Chandler, Charlotte (2006). It's only a movie: Alfred Hitchcock, A Personal Biography. Hal Leonard Corporation. ISBN 978-1-55783-692-2.
 Wen-Long Chin, "Spectrum Sensor Employing Continuous Pilot Tones in Cognitive Radio Systems", Access IEEE, vol. 5, pp. 8444-8450, 2017.
 
 Kyounghwan Lee, Aylin Yener, "Throughput Enhancing Cooperative Spectrum Sensing Strategies for Cognitive Radios", Signals Systems and Computers 2007. ACSSC 2007. Conference Record of the Forty-First Asilomar Conference on, pp. 2045-2049, 2007.
 
 ## Interessenten:
 
+
+# Objekt 2
 ## Hersteller:
 Ricoh
 
@@ -35,10 +38,15 @@ Lampe: 8V 50 W
 Kapazität Band: 120m 
 Ton : Nein
 
-Das Trioscope vom Labor Luzern ist ein wertvolles und filmgeschichtlich relevantes Artefakt. Es entstammt der geheimen Sammlung Alfred Hitchcocks. Wie in seiner Biografie nachzulesen, fand darauf die erste private Filmvorführung von "Bugs Bunny" (Heimdahl 1966, USA) in Hitchcocks geheimer Filmkammer statt. Aufgrund einer falschen Einstellung ging die Filmrolle der Nachwelt verloren. Glücklicherweise wurde 1986 eine zweite Kopie davon entdeckt, die nun im Smithsonian National Museum for American History in der Sammlung "Popular Culture" lagert. 
+Das Trioscope vom Labor Luzern ist ein wertvolles und filmgeschichtlich relevantes Artefakt. Es entstammt der geheimen Sammlung Alfred Hitchcocks. Wie in seiner Biografie nachzulesen, fand darauf die erste private Filmvorführung von "Bugs Bunny" (Heimdahl 1966, USA) in Hitchcocks geheimer Filmkammer statt. Aufgrund einer falschen Einstellung ging die Filmrolle der Nachwelt verloren. Glücklicherweise wurde 1986 eine zweite Kopie davon entdeckt, die nun im Smithsonian National Museum for American History in der Sammlung "Popular Entertainment" lagert. 
 
 ## Funktionstüchtigkeit:
 Unbekannt.
+
+## Literatur:
+Chandler, Charlotte (2006). It's only a movie: Alfred Hitchcock, A Personal Biography. Hal Leonard Corporation.
+
+Beck, Jerry; Friedwald, Will (1989). Looney Tunes and Merrie Melodies. New York: Henry Holt. 
 
 ## Interessenten:
 
