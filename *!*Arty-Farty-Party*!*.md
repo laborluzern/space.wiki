@@ -128,14 +128,27 @@ Liste der Standorte:
 # Objekt 6
 
 ## Hersteller:
+OPTAC
 
 ## Name:
+OPTAC Schallpegelmesser SLM 4
 
 ## Beschreibung
+Ein very good looking Schallpegelmessgerät im Industrie Design. Mit einem äusserst Robusten 5-Pin Mikrofon welches auswechselbar ist, natürlich in edelster Chromstahl Ausführung.
+Die dB Werte können anhand einer analog-mechanischer Anzeige abgelesen werden. Die Were lassen sich von 40dB bis 120Db kalibrieren. Ausserdem besteht die Möglichkeit die 1,5V LR14 Batterie mit der analog-Mechanischen Messanzeige zu messen. Das Batteriefach lässt sich Kinderleicht durch einen einfach Push-Button öffnen.
+Als extra feature, unten am Geräteboden, ist ein -/+ Bannanensocket Female vorhanden. Also ist die Batterie im Arsch, steck dein bestet 1,5Volt Netzteil, oder auch Labornetzteil, in die Bänänäsocket und let's fetz!
+<br>
+<br>
+<br>
 
+<img src="https://user-images.githubusercontent.com/32341912/42350900-cb14a9ae-80b2-11e8-9bd9-662dd65bbada.JPG" alt="" width="800">
+<br>
+<br>
+<img src="https://user-images.githubusercontent.com/32341912/42350951-f8496ec8-80b2-11e8-8028-7d1ed38b39ea.JPG" alt="" width="450">
 ## Literatur:
 
 ## Funktionsfähigkeit:
+Funktioniert
 
 ## Interessenten:
 
