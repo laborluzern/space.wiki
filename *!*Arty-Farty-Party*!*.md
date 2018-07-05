@@ -10,8 +10,11 @@ Ein Spektrumanalysator ist ein in der elektrischen Messtechnik eingesetztes Mess
 
 Spektrumanalysatoren werden unter anderem im Bereich der elektrischen Schaltungsentwicklung und der Hochfrequenztechnik eingesetzt.
 
+![](https://user-images.githubusercontent.com/32341912/42344209-e29239e6-809b-11e8-9d32-89cfebc86bf4.JPG )
+
+![](https://user-images.githubusercontent.com/32341912/42344205-dfcb6ad4-809b-11e8-8e63-f79e4757159f.JPG)
 ## Funktionstüchtigkeit: 
-Unbekannt.
+Defekt
 
 ## Literatur:
 Y. Cheng, J. T. Kringlebotn, W. H. Loh, R. I. Laming, and D. N. Payne, "Stable single-frequency traveling-wave fiber loop laser with integral saturable-absorber-based tracking narrow-band filter," Opt. Lett. 20, 875-877 (1995)
@@ -47,6 +50,11 @@ Unbekannt.
 Chandler, Charlotte (2006). It's only a movie: Alfred Hitchcock, A Personal Biography. Hal Leonard Corporation.
 
 Beck, Jerry; Friedwald, Will (1989). Looney Tunes and Merrie Melodies. New York: Henry Holt. 
+
+
+![](https://user-images.githubusercontent.com/32341912/42344692-6b7ff35a-809d-11e8-8513-d849e33faaf2.JPG)
+
+![dsc01460](https://user-images.githubusercontent.com/32341912/42344766-a31d632e-809d-11e8-9241-6711363d7d22.JPG))
 
 ## Interessenten:
 
