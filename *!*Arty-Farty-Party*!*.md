@@ -95,10 +95,11 @@ Swisstel 1989 Modelltyp: Arty Farty Party
 ## Beschreibung
 siehe Abbildung...
 
+<img style="position: absolute; top: 0px; left: 364px;" src="http://luna-live.library.cmu.edu/MediaManager/srvr?mediafile=/Size4/CMUccm-3-NA/1029/1989_8.jpg" width="366" height="518">
+
+
 ## Literatur:
 http://luna.library.cmu.edu/luna/servlet/view/search/?showall=who&embedded=true&widgettype=thumbnail&os=200&res=1&pgs=100&cic=cmuccm~3~3&widgetformat=wiki (Stand 5.7.2018)
-
-<iframe id="widgetPreview" frameBorder="0"  width="700px"  height="350px"  border="0px" style="border:0px solid white"  src="http://luna.library.cmu.edu/luna/servlet/workspace/handleMediaPlayer?qvq=lc:CMUccm~3~3&trs=496&mi=227&lunaMediaId=CMUccm~3~3~9128~114210&embedded=true&cic=CMUccm~3~3&fromWidgetCreator=1&widgetType=workspace&widgetType=workspace&cic=CMUccm~3~3&widgetFormat=javascript&widgetFormat=javascript&widgetType=workspace&controls=1&nsip=1" ></iframe>
 
 ## Funktionsfähigkeit:
 Auktionsobjekt für das LABOR Luzern
