@@ -76,6 +76,10 @@ This keyboard comes with an absurdly large warning label on the back about the h
 ## Funktionsfähigkeit:
 warning label with keyboard attached
 
+![](https://user-images.githubusercontent.com/32341912/42345151-bc960274-809e-11e8-9c7e-aad23f16bd9d.JPG)
+
+![](https://user-images.githubusercontent.com/32341912/42345155-c1737f88-809e-11e8-82af-ddc414bb0885.JPG)
+
 ## Interessenten:
 
 Liste der Standorte:
