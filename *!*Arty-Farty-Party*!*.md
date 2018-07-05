@@ -101,6 +101,13 @@ siehe Abbildung...
 
 <img style="position: absolute; top: 0px; left: 364px;" src="http://luna-live.library.cmu.edu/MediaManager/srvr?mediafile=/Size4/CMUccm-3-NA/1029/1989_8.jpg" width="366" height="518">
 
+<img src="https://user-images.githubusercontent.com/32341912/42350154-905df912-80af-11e8-8ae4-fb8da1236aee.JPG" alt="" width="800">
+<br>
+<br>
+<img src="https://user-images.githubusercontent.com/32341912/42350165-97ed6500-80af-11e8-9165-62c119504af2.JPG" alt="" width="800">
+
+
+
 
 ## Literatur:
 http://luna.library.cmu.edu/luna/servlet/view/search/?showall=who&embedded=true&widgettype=thumbnail&os=200&res=1&pgs=100&cic=cmuccm~3~3&widgetformat=wiki (Stand 5.7.2018)
