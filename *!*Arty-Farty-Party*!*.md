@@ -100,7 +100,8 @@ Swisstel 1989 Modelltyp: Arty Farty Party
 siehe Abbildung...
 
 <img style="position: absolute; top: 0px; left: 364px;" src="http://luna-live.library.cmu.edu/MediaManager/srvr?mediafile=/Size4/CMUccm-3-NA/1029/1989_8.jpg" width="366" height="518">
-
+<br>
+<br>
 <img src="https://user-images.githubusercontent.com/32341912/42350154-905df912-80af-11e8-8ae4-fb8da1236aee.JPG" alt="" width="800">
 <br>
 <br>
