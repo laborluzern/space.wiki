@@ -10,9 +10,11 @@ Ein Spektrumanalysator ist ein in der elektrischen Messtechnik eingesetztes Mess
 
 Spektrumanalysatoren werden unter anderem im Bereich der elektrischen Schaltungsentwicklung und der Hochfrequenztechnik eingesetzt.
 
-![](https://user-images.githubusercontent.com/32341912/42344209-e29239e6-809b-11e8-9d32-89cfebc86bf4.JPG )
+<img src="https://user-images.githubusercontent.com/32341912/42344209-e29239e6-809b-11e8-9d32-89cfebc86bf4.JPG" alt="" width="800">
+<br>
+<br>
+<img src="https://user-images.githubusercontent.com/32341912/42344205-dfcb6ad4-809b-11e8-8e63-f79e4757159f.JPG" alt="" width="800">
 
-![](https://user-images.githubusercontent.com/32341912/42344205-dfcb6ad4-809b-11e8-8e63-f79e4757159f.JPG)
 ## Funktionstüchtigkeit: 
 Defekt
 
@@ -52,9 +54,10 @@ Chandler, Charlotte (2006). It's only a movie: Alfred Hitchcock, A Personal Biog
 Beck, Jerry; Friedwald, Will (1989). Looney Tunes and Merrie Melodies. New York: Henry Holt. 
 
 
-![](https://user-images.githubusercontent.com/32341912/42344692-6b7ff35a-809d-11e8-8513-d849e33faaf2.JPG)
-
-![dsc01460](https://user-images.githubusercontent.com/32341912/42344766-a31d632e-809d-11e8-9241-6711363d7d22.JPG))
+<img src="https://user-images.githubusercontent.com/32341912/42344692-6b7ff35a-809d-11e8-8513-d849e33faaf2.JPG" alt="" width="800">
+<br>
+<br>
+<img src="https://user-images.githubusercontent.com/32341912/42344766-a31d632e-809d-11e8-9241-6711363d7d22.JPG" alt="" width="800">
 
 ## Interessenten:
 
@@ -75,10 +78,11 @@ This keyboard comes with an absurdly large warning label on the back about the h
 
 ## Funktionsfähigkeit:
 warning label with keyboard attached
+<br>
+<br>
+<img src="https://user-images.githubusercontent.com/32341912/42345151-bc960274-809e-11e8-9c7e-aad23f16bd9d.JPG" alt="" width="400">
 
-![](https://user-images.githubusercontent.com/32341912/42345151-bc960274-809e-11e8-9c7e-aad23f16bd9d.JPG)
-
-![](https://user-images.githubusercontent.com/32341912/42345155-c1737f88-809e-11e8-82af-ddc414bb0885.JPG)
+<img src="https://user-images.githubusercontent.com/32341912/42345155-c1737f88-809e-11e8-82af-ddc414bb0885.JPG" alt="" width="300">
 
 ## Interessenten:
 
