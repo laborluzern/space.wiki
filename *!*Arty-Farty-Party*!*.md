@@ -87,16 +87,29 @@ Liste der Standorte:
 # Objekt 5
 
 ## Hersteller:
+PTT
 
 ## Name:
+Swisstel 1989 Modelltyp: Arty Farty Party
 
 ## Beschreibung
+siehe Abbildung...
 
 ## Literatur:
+http://luna.library.cmu.edu/luna/servlet/view/search/?showall=who&embedded=true&widgettype=thumbnail&os=200&res=1&pgs=100&cic=cmuccm~3~3&widgetformat=wiki (Stand 5.7.2018)
+
+![SwisstelCommercial](http://luna.library.cmu.edu/luna/servlet/detail/CMUccm~3~3~9128~114210:SwissTel---Das-Telefon,-das-Farbe-b?qvq=lc:CMUccm~3~3&mi=227&trs=496)
+
 
 ## Funktionsfähigkeit:
+Auktionsobjekt für das LABOR Luzern
+
 
 ## Interessenten:
+
+
+
+
 
 Liste der Standorte:
 
