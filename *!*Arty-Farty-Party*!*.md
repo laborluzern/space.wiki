@@ -145,6 +145,8 @@ Als extra feature, unten am Geräteboden, ist ein -/+ Bannanensocket Female vorh
 <br>
 <br>
 <img src="https://user-images.githubusercontent.com/32341912/42350951-f8496ec8-80b2-11e8-8028-7d1ed38b39ea.JPG" alt="" width="450">
+<br>
+<br>
 ## Literatur:
 
 ## Funktionsfähigkeit:
