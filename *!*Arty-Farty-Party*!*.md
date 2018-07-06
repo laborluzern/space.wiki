@@ -10,10 +10,10 @@ Ein Spektrumanalysator ist ein in der elektrischen Messtechnik eingesetztes Mess
 
 Spektrumanalysatoren werden unter anderem im Bereich der elektrischen Schaltungsentwicklung und der Hochfrequenztechnik eingesetzt.
 
-<img src="https://user-images.githubusercontent.com/32341912/42344209-e29239e6-809b-11e8-9d32-89cfebc86bf4.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42344209-e29239e6-809b-11e8-9d32-89cfebc86bf4.JPG" alt="" width="500">
 <br>
 <br>
-<img src="https://user-images.githubusercontent.com/32341912/42344205-dfcb6ad4-809b-11e8-8e63-f79e4757159f.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42344205-dfcb6ad4-809b-11e8-8e63-f79e4757159f.JPG" alt="" width="500">
 
 ## Funktionstüchtigkeit: 
 Defekt
@@ -54,10 +54,10 @@ Chandler, Charlotte (2006). It's only a movie: Alfred Hitchcock, A Personal Biog
 Beck, Jerry; Friedwald, Will (1989). Looney Tunes and Merrie Melodies. New York: Henry Holt. 
 
 
-<img src="https://user-images.githubusercontent.com/32341912/42344692-6b7ff35a-809d-11e8-8513-d849e33faaf2.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42344692-6b7ff35a-809d-11e8-8513-d849e33faaf2.JPG" alt="" width="500">
 <br>
 <br>
-<img src="https://user-images.githubusercontent.com/32341912/42344766-a31d632e-809d-11e8-9241-6711363d7d22.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42344766-a31d632e-809d-11e8-9241-6711363d7d22.JPG" alt="" width="500">
 
 ## Interessenten:
 
@@ -102,10 +102,10 @@ siehe Abbildung...
 <img style="position: absolute; top: 0px; left: 364px;" src="http://luna-live.library.cmu.edu/MediaManager/srvr?mediafile=/Size4/CMUccm-3-NA/1029/1989_8.jpg" width="366" height="518">
 <br>
 <br>
-<img src="https://user-images.githubusercontent.com/32341912/42350154-905df912-80af-11e8-8ae4-fb8da1236aee.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42350154-905df912-80af-11e8-8ae4-fb8da1236aee.JPG" alt="" width="500">
 <br>
 <br>
-<img src="https://user-images.githubusercontent.com/32341912/42350165-97ed6500-80af-11e8-9165-62c119504af2.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42350165-97ed6500-80af-11e8-9165-62c119504af2.JPG" alt="" width="500">
 
 
 
@@ -141,10 +141,10 @@ Als extra feature, unten am Geräteboden, ist ein -/+ Bannanensocket Female vorh
 <br>
 <br>
 
-<img src="https://user-images.githubusercontent.com/32341912/42350900-cb14a9ae-80b2-11e8-9bd9-662dd65bbada.JPG" alt="" width="800">
+<img src="https://user-images.githubusercontent.com/32341912/42350900-cb14a9ae-80b2-11e8-9bd9-662dd65bbada.JPG" alt="" width="500">
 <br>
 <br>
-<img src="https://user-images.githubusercontent.com/32341912/42350951-f8496ec8-80b2-11e8-8028-7d1ed38b39ea.JPG" alt="" width="450">
+<img src="https://user-images.githubusercontent.com/32341912/42350951-f8496ec8-80b2-11e8-8028-7d1ed38b39ea.JPG" alt="" width="500">
 <br>
 <br>
 
