@@ -156,3 +156,34 @@ Funktioniert
 ## Interessenten:
 
 Liste der Standorte:
+
+# Objekt 7
+Röhrenradio anfangs 50er Jahre
+
+## Hersteller: 
+Biennophone
+
+## Name: 
+M5032 9902
+
+## Beschreibung: 
+Es hat einen Grammophone-Eingang!
+Leute !!! 
+Dann kann man damit Gitarre spielen.
+Man braucht im Moment noch 2 Bananen-
+steckerkabel und natürlich ein Verbindungs-
+kabel zur E-Gitarre. Hinten steht drauf, 
+wo die Masse ist (unterer Bananenstecker-
+Eingang)!
+
+## Funktionstüchtigkeit: 
+Ohne Gewähr. Es kann jeder Zeit explodieren.
+Klingt aber sehr schön auch mit modernen Sound-
+Quellen (getestet 5.9.2018 AD mit Samsung Galaxy S3, 
+Occasion und auch immer noch funktionstüchtig).
+
+## Literatur:
+https://www.radiomuseum.org/r/biennophon_auch_1943_5032_1.html
+
+## Interessenten:
+Ralf Keller und Felix Bänteli und natürlich Fabio Colledani
