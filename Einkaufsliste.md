@@ -8,7 +8,7 @@
 - Feinschraubenzieher Set Spezial	
 
 - decoupiersäge (bestenfalls anhand Muster)	
-Spezialschraubenzeiher CONRAD set 70.- laut Daniel
+- Spezialschraubenzeiher CONRAD set 70.- laut Daniel
 
 ***
 # Elektro
@@ -19,6 +19,7 @@ Spezialschraubenzeiher CONRAD set 70.- laut Daniel
 - at tiny?!
 - 4093 CD
 - lm386 AMP IC
+- Presshülsen
 
 ## Wär gut
 
