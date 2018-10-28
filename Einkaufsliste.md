@@ -5,7 +5,8 @@
 - Holzbohrer Set	
 - Eisensäge Blatt (bestenfalls anhand Muster)	
 - Edding Schwarz		
-- Feinschraubenzieher Set Spezial	
+- Feinschraubenzieher Set Spezial
+- Kabelbriden 	
 
 - decoupiersäge (bestenfalls anhand Muster)	
 - Spezialschraubenzeiher CONRAD set 70.- laut Daniel
