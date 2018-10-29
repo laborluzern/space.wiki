@@ -7,6 +7,7 @@ Bitte schreibt euren Namen hin damit ihr bei Fragen
 - Holzbohrer Set	
 - Eisensäge Blatt (bestenfalls anhand Muster)		
 - Kabelbriden 	
+- Aderendhülsen
 
 - decoupiersäge (bestenfalls anhand Muster)	
 - Spezialschraubenzeiher CONRAD set 70.- laut Daniel
