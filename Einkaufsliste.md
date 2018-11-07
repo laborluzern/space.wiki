@@ -2,6 +2,7 @@ Bitte schreibt euren Namen hin damit ihr bei Fragen
 
 # Allgemein
 ## Dringend
+- Steckerleiste mit Sicherung
 - Senkkopfbohrer diverse
 - Panzertape
 - Holzbohrer Set	
