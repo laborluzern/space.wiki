@@ -1,0 +1,6 @@
+- Drehbankfeile
+  - https://www.rcm-machines.com/de/drehbankfeile-190-x-20-mm,-ohne-feilenheft,-feilengriff/rcdbf190-20?number=RCDBF190-20
+  - https://www.brwtools.ch/de/pferd-drehbankfeile-1612-de-318225.0100.html
+- Schlichtfeile?
+- HSS-Drehling zum Werkzeug selbst schleifen
+- Ausdrehstange (fuer kleine Durchmesser?)
