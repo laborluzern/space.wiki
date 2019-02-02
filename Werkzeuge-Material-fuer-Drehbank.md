@@ -4,3 +4,7 @@
 - Schlichtfeile?
 - HSS-Drehling zum Werkzeug selbst schleifen
 - Ausdrehstange (fuer kleine Durchmesser?)
+
+* Material
+** Plastik
+- https://www.apsoparts.com/ishop/de-CH/Kunststofftechnik/Halbfabrikate/category/node/14265.xhtml
